@@ -68,15 +68,15 @@ Make sure you have the following installed:
 
 An early development APK is available through GitHub Releases.
 
-[Download Tandem APK](https://github.com/Faizan40404/Tandem/releases/latest)
+[Download Tandem APK](https://github.com/Faizan40404/Tandem/releases/download/v1.0.0/app-release.apk)
 
 **Note:** This version is intended for testing and demonstration, not production use.
 
 ## Project Links
 
 - **GitHub Repository:** https://github.com/Faizan40404/Tandem
-- **Figma Design:** [Add Figma Design Link]
-- **Figma Prototype:** [Add Figma Prototype Link]
+- **Figma Design:** https://www.figma.com/design/amBzqiW6F2cylVb1lauEc7/Group22_Phase3_Tandem?node-id=0-1&t=XA7QgqATwVhkNDmA-1
+- **Figma Prototype:** https://www.figma.com/proto/amBzqiW6F2cylVb1lauEc7/Group22_Phase3_Tandem?node-id=411-5332&p=f&t=0Zhr2SPNpv2ZCTax-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
 - **Demo Video:** [Add Demo Video Link]
 
 ## Disclaimer
